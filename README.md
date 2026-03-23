@@ -28,3 +28,5 @@ As the stx-allele detection produced a datafile with multiple rows for sequences
 \
 \
 **Counts of Stx-allele by Isolation Source**
+
+Counts of stx-alleles by isolation source were conducted using the stx_gene_and_source_counter.py code with the aggregated table (produced above) as input.
