@@ -15,7 +15,7 @@ this code counts the Stx-protein profiles and alleles by isolation source
 
 
 \
-The following steps were taken to assign source information and detect Stx-alleles:
+**The following steps were taken to assign source information and detect Stx-alleles:**
 
 **1. Isolation Source Determination**: The metadata tsv-file from the NCBI MicroBIGG-E dataset (accessed 2025-06-16) was downloaded, and the source_and_resistance categorizer [Cooper et al., 2024](https://github.com/OLC-Bioinformatics/source_and_resistance_categorizer) was used to assign source_type information for each sequence based on the sequence contributer provided IFSAC and isolate source information. The datafile was then manually curated to fill-in the gaps and assign any missing source-category information where possible.
 
