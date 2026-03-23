@@ -21,6 +21,7 @@ this code counts the Stx-protein profiles and alleles by isolation source
 
 **2. Stx-allele detection**: Raw sequences from the NCBI MicroBIGG-E dataset (accessed 2025-06-16) were downloaded. Stx-alleles were detected  using KMA-1.6.8 with the curated Stx-operon database (available at: INSERT LINK).
 
+\
 Results from Stx-allele detection with KMA and metadata source-assignment were aggregated using python and pandas.merge commands.
 
 As the stx-allele detection produced a datafile with multiple rows for sequences where more than one stx-allele was present, the data table was then aggregated using python and the "groupby" function to produce a table with one row per unique sequence, and columns containing all stx-allele information for each sequence.
