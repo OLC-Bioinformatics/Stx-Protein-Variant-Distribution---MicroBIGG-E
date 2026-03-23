@@ -13,7 +13,7 @@ Cooper, A. L., Wong, A., Tamber, S., Blais, B. W., & Carrillo, C. D. (2024). Ana
 Using information aggregated from the MicroBIGG-E dataset (available at: [https://www.ncbi.nlm.nih.gov/pathogens/](https://www.ncbi.nlm.nih.gov/pathogens/microbigge/)), and Stx-variant determination as described in Clarke et al., 2026,
 this code counts the Stx-protein profiles and alleles by isolation source
 
-\
+
 \
 
 The following steps were taken to assign source information and detect Stx-alleles:
