@@ -11,10 +11,13 @@ Cooper, A. L., Wong, A., Tamber, S., Blais, B. W., & Carrillo, C. D. (2024). Ana
 \
 \
 Using information aggregated from the MicroBIGG-E dataset (available at: [https://www.ncbi.nlm.nih.gov/pathogens/](https://www.ncbi.nlm.nih.gov/pathogens/microbigge/)), and Stx-variant determination as described in Clarke et al., 2026,
-this code counts the Stx-protein profiles and alleles by isolation source.
+this code counts the Stx-protein profiles and alleles by isolation source
+\
+\
 
+The following steps were taken to assign source information and detect Stx-alleles:
 
-1. The metadata tsv-file from the NCBI MicroBIGG-E dataset (accessed 2025-06-16) was downloaded, and the source_and_resistance categorizer [Cooper et al., 2024](https://github.com/OLC-Bioinformatics/source_and_resistance_categorizer) was used to assign source_type information for each sequence based on the sequence contributer provided IFSAC and isolate source information. The datafile was then manually curated to fill-in the gaps and assign any missing source-category information where possible.
+1. *Isolation Source Determination*: The metadata tsv-file from the NCBI MicroBIGG-E dataset (accessed 2025-06-16) was downloaded, and the source_and_resistance categorizer [Cooper et al., 2024](https://github.com/OLC-Bioinformatics/source_and_resistance_categorizer) was used to assign source_type information for each sequence based on the sequence contributer provided IFSAC and isolate source information. The datafile was then manually curated to fill-in the gaps and assign any missing source-category information where possible.
 
 2. Raw sequences from the NCBI MicroBIGG-E dataset (accessed 2025-06-16) were downloaded. Stx-alleles were detected  using KMA-1.6.8 with the curated Stx-operon database (available at: INSERT LINK).
 
