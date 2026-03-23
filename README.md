@@ -25,4 +25,6 @@ Results from Stx-allele detection with KMA and metadata source-assignment were a
 
 As the stx-allele detection produced a datafile with multiple rows for sequences where more than one stx-allele was present, the data table was then aggregated using python and the "groupby" function to produce a table with one row per unique sequence, and columns containing all stx-allele information for each sequence.
 
-
+\
+\
+**Counts of Stx-allele by Isolation Source**
