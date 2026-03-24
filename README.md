@@ -34,7 +34,7 @@ As the stx-allele detection produced a datafile with multiple rows for sequences
 Counts of stx-alleles by isolation source were conducted using the [stx_gene_and_source_counter.py](stx_gene_and_source_counter.py) code with the [aggregated table](Extras/Data_files/aggregated_microbiggs_with_sourcedata.csv) (produced above) as input.
 
 
-\
+
 ### Source Definitions
 <br/>
 For the purpose of this study, isolation source assignment was conducted using the following criteria:
