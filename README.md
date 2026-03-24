@@ -40,7 +40,7 @@ Counts of stx-alleles by isolation source were conducted using the [stx_gene_and
 For the purpose of this study, isolation source assignment was conducted using the following criteria:
 
 \
-**Animal -** any whole animal, biological tissue, or part of an animal including a wound sample from an animal. If a cut of meat was not specified, was placed in animal category. If a food animal and ‘carcass’ was listed, was considered meat. If "feces" was listed it was considered an animal, however if the source attributes were "feces with soil" or "farm manure" it was placed in the environmental category. Mastitis milk, abceses,  and other diseased/infected parts from animals were left in animal category. Birds were also defined as animals. Flies or insects were not considered animals, and were placed in the "other" category.
+**Animal -** any whole animal, biological tissue, or part of an animal including a wound sample from an animal. If a cut of meat was not specified, was placed in animal category. If a food animal and ‘carcass’ was listed, was considered meat. If "feces" was listed it was considered an animal, however if the source attributes were "feces with soil" or "farm manure" it was placed in the environmental category. Birds were also defined as animals. Fish, oysters, and seafood products commonly consumed by humans were placed in the "food" category. Mastitis milk, abceses,  and other diseased/infected parts from animals were left in animal category. Flies or insects were not considered animals, and were placed in the "other" category.
 
 **Animal Feed -** Any feed or food listed as an animal or pet food, including domestic or companion animal food, treats, silage, and livestock feed.
 
@@ -48,7 +48,7 @@ For the purpose of this study, isolation source assignment was conducted using t
 
 **Environment -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, manure and bedding.
 
-**Food -** Any entry listed as food, vegetables, fruit, grains, dairy, and mixed food products. Also any animal part that is a meat product.
+**Food -** Any entry listed as food, vegetables, fruit, grains, dairy, fish/seafood products, and mixed food products. Also any animal part that is a meat product.
 
 **Not Provided -** Any entry that did not provide enough information to assign a category, or where "not provided" had been indicated.
 
