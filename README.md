@@ -48,7 +48,7 @@ For the purpose of this study, isolation source assignment was conducted using t
 
 **Environment -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, including those with manure mixed with soil: manure and bedding, manure in pasture, etc.
 
-**Food -** Any entry listed as food, vegetables, fruit, grains, dairy, fish/seafood products, and mixed food products. Also any animal part that is a meat product.
+**Food -** Any entry listed as food: vegetables, fruit, grains, dairy, fish/seafood products, and mixed food products. Also any animal part that is a meat product. Animal feed and raw companion animal feeds were assigned to the Animal Feed category.
 
 **Not Provided -** Any entry that did not provide enough information to assign a category, or where "not provided" had been indicated.
 
