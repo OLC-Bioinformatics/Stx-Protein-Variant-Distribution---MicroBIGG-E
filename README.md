@@ -33,7 +33,7 @@ As the stx-allele detection produced a datafile with multiple rows for sequences
 
 Counts of stx-alleles by isolation source were conducted using the [stx_gene_and_source_counter.py](stx_gene_and_source_counter.py) code with the [aggregated table](Extras/Data_files/aggregated_microbiggs_with_sourcedata.csv) (produced above) as input.
 
-\
+
 \
 ### Source Definitions
 <br/>
@@ -43,6 +43,10 @@ For the purpose of this study, isolation source assignment was conducted using t
 
 **Animal Feed -** Any feed or food listed as an animal or pet food, including domestic or companion animal food, treats, silage, and livestock feed.
 
+**Clinical -** all entries listed as clinical that also specified human or "Homo sapiens". If human, Homo sapiens, or another host organism was not indicated, the sequence was assigned "Not Provided" (this is due to a number of entries where epi_type are listed as "clinical or host associated" but with an animal source - as we could not differentiate without additional information we placed these "clinical" entries with missing information in the "Not Provided" category.
+
 **Environment -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, manure and bedding.
 
-**Clinical -** all entries listed as clinical that also specified human or "Homo sapiens". If human, Homo sapiens, or another host organism was not indicated, the sequence was assigned "Not Provided" (this is due to a number of entries that are listed as "clinical" but with an animal source, as we could not differentiate without additional information we placed "clinical" entries without additional information in the "Not Provided" category.
+**Not Provided -** Any entry that did not provide enough information to assign a category, or where "not provided" had been indicated.
+
+**Other -**
