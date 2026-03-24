@@ -52,4 +52,4 @@ For the purpose of this study, isolation source assignment was conducted using t
 
 **Not Provided -** Any entry that did not provide enough information to assign a category, or where "not provided" had been indicated.
 
-**Other -**
+**Other -** Laboratory strains, and anything else that did not fit the above categories but had additional information which placed it outside of the "Not Provided" category.
