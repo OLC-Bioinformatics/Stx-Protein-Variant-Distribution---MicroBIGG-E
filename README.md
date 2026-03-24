@@ -39,6 +39,7 @@ Counts of stx-alleles by isolation source were conducted using the [stx_gene_and
 <br/>
 For the purpose of this study, isolation source assignment was conducted using the following criteria:
 <br/>
+
 **Animal -** any whole animal, biological tissue, or part of an animal including a wound sample from an animal. If a cut of meat was not specified, was placed in animal category. If a food animal and ‘carcass’ was listed, was considered meat. If "feces" was listed it was considered an animal, however if the source attributes were "feces with soil" or "farm manure" it was placed in the environmental category. Mastitis milk, abceses,  and other diseased/infected parts from animals were left in animal category. Birds were also defined as animals. Flies or insects were not considered animals, and were placed in the "other" category.
 
 **Animal Feed -** Any feed or food listed as an animal or pet food, including domestic or companion animal food, treats, silage, and livestock feed.
