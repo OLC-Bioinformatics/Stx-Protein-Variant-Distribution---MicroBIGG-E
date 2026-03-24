@@ -48,6 +48,8 @@ For the purpose of this study, isolation source assignment was conducted using t
 
 **Environment -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, manure and bedding.
 
+**Food -** Any entry listed as food, vegetables, fruit, grains, dairy, and mixed food products. Also any animal part that is a meat product.
+
 **Not Provided -** Any entry that did not provide enough information to assign a category, or where "not provided" had been indicated.
 
 **Other -**
