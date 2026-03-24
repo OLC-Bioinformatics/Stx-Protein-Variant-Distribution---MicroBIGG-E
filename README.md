@@ -46,7 +46,7 @@ For the purpose of this study, isolation source assignment was conducted using t
 
 **Clinical -** all entries listed as clinical that also specified human or "Homo sapiens". If human, Homo sapiens, or another host organism was not indicated, the sequence was assigned "Not Provided" (this is due to a number of entries where epi_type are listed as "clinical or host associated" but with an animal source - as we could not differentiate without additional information we placed these "clinical" entries with missing information in the "Not Provided" category.
 
-**Environment -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, manure and bedding.
+**Environment -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, including those with manure mixed with soil: manure and bedding, manure in pasture, etc.
 
 **Food -** Any entry listed as food, vegetables, fruit, grains, dairy, fish/seafood products, and mixed food products. Also any animal part that is a meat product.
 
