@@ -1,0 +1,148 @@
+Genus,Total_w_StxProfile,Stx_profile,Source,total_from_source_with_profile
+Escherichia coli,62452,Stx1a,Animal,6107
+Escherichia coli,62452,Stx1a,Animal feed,10
+Escherichia coli,62452,Stx1a,Human clinical,52480
+Escherichia coli,62452,Stx1a,Food,1688
+Escherichia coli,62452,Stx1a,Environmental,1478
+Escherichia coli,62452,Stx1a,Other,65
+Escherichia coli,62452,Stx1a,Not Provided,634
+Escherichia coli,309,Stx1d,Animal,71
+Escherichia coli,309,Stx1d,Animal feed,0
+Escherichia coli,309,Stx1d,Human clinical,128
+Escherichia coli,309,Stx1d,Food,58
+Escherichia coli,309,Stx1d,Environmental,38
+Escherichia coli,309,Stx1d,Other,4
+Escherichia coli,309,Stx1d,Not Provided,10
+Escherichia coli,0,Stx1e,Animal,0
+Escherichia coli,0,Stx1e,Animal feed,0
+Escherichia coli,0,Stx1e,Human clinical,0
+Escherichia coli,0,Stx1e,Food,0
+Escherichia coli,0,Stx1e,Environmental,0
+Escherichia coli,0,Stx1e,Other,0
+Escherichia coli,0,Stx1e,Not Provided,0
+Escherichia coli,6535,Stx1c,Animal,704
+Escherichia coli,6535,Stx1c,Animal feed,7
+Escherichia coli,6535,Stx1c,Human clinical,5524
+Escherichia coli,6535,Stx1c,Food,217
+Escherichia coli,6535,Stx1c,Environmental,36
+Escherichia coli,6535,Stx1c,Other,12
+Escherichia coli,6535,Stx1c,Not Provided,42
+Escherichia coli,12,Stx2acd,Animal,3
+Escherichia coli,12,Stx2acd,Animal feed,0
+Escherichia coli,12,Stx2acd,Human clinical,6
+Escherichia coli,12,Stx2acd,Food,1
+Escherichia coli,12,Stx2acd,Environmental,2
+Escherichia coli,12,Stx2acd,Other,0
+Escherichia coli,12,Stx2acd,Not Provided,0
+Escherichia coli,22016,Stx2c,Animal,2671
+Escherichia coli,22016,Stx2c,Animal feed,0
+Escherichia coli,22016,Stx2c,Human clinical,17654
+Escherichia coli,22016,Stx2c,Food,748
+Escherichia coli,22016,Stx2c,Environmental,672
+Escherichia coli,22016,Stx2c,Other,11
+Escherichia coli,22016,Stx2c,Not Provided,260
+Escherichia coli,3528,Stx2d,Animal,1477
+Escherichia coli,3528,Stx2d,Animal feed,5
+Escherichia coli,3528,Stx2d,Human clinical,1526
+Escherichia coli,3528,Stx2d,Food,280
+Escherichia coli,3528,Stx2d,Environmental,181
+Escherichia coli,3528,Stx2d,Other,8
+Escherichia coli,3528,Stx2d,Not Provided,56
+Escherichia coli,7,Stx2h,Animal,2
+Escherichia coli,7,Stx2h,Animal feed,0
+Escherichia coli,7,Stx2h,Human clinical,4
+Escherichia coli,7,Stx2h,Food,0
+Escherichia coli,7,Stx2h,Environmental,0
+Escherichia coli,7,Stx2h,Other,0
+Escherichia coli,7,Stx2h,Not Provided,1
+Escherichia coli,81,Stx2i,Animal,22
+Escherichia coli,81,Stx2i,Animal feed,1
+Escherichia coli,81,Stx2i,Human clinical,26
+Escherichia coli,81,Stx2i,Food,30
+Escherichia coli,81,Stx2i,Environmental,2
+Escherichia coli,81,Stx2i,Other,0
+Escherichia coli,81,Stx2i,Not Provided,1
+Escherichia coli,91,Stx2l,Animal,11
+Escherichia coli,91,Stx2l,Animal feed,0
+Escherichia coli,91,Stx2l,Human clinical,59
+Escherichia coli,91,Stx2l,Food,10
+Escherichia coli,91,Stx2l,Environmental,6
+Escherichia coli,91,Stx2l,Other,0
+Escherichia coli,91,Stx2l,Not Provided,5
+Escherichia coli,7,Stx2m,Animal,0
+Escherichia coli,7,Stx2m,Animal feed,0
+Escherichia coli,7,Stx2m,Human clinical,7
+Escherichia coli,7,Stx2m,Food,0
+Escherichia coli,7,Stx2m,Environmental,0
+Escherichia coli,7,Stx2m,Other,0
+Escherichia coli,7,Stx2m,Not Provided,0
+Escherichia coli,147,Stx2n,Animal,3
+Escherichia coli,147,Stx2n,Animal feed,0
+Escherichia coli,147,Stx2n,Human clinical,135
+Escherichia coli,147,Stx2n,Food,9
+Escherichia coli,147,Stx2n,Environmental,0
+Escherichia coli,147,Stx2n,Other,0
+Escherichia coli,147,Stx2n,Not Provided,0
+Escherichia coli,11,Stx2o,Animal,1
+Escherichia coli,11,Stx2o,Animal feed,0
+Escherichia coli,11,Stx2o,Human clinical,8
+Escherichia coli,11,Stx2o,Food,0
+Escherichia coli,11,Stx2o,Environmental,1
+Escherichia coli,11,Stx2o,Other,0
+Escherichia coli,11,Stx2o,Not Provided,1
+Escherichia coli,1,Stx2a-Stx2f_chimera,Animal,0
+Escherichia coli,1,Stx2a-Stx2f_chimera,Animal feed,0
+Escherichia coli,1,Stx2a-Stx2f_chimera,Human clinical,1
+Escherichia coli,1,Stx2a-Stx2f_chimera,Food,0
+Escherichia coli,1,Stx2a-Stx2f_chimera,Environmental,0
+Escherichia coli,1,Stx2a-Stx2f_chimera,Other,0
+Escherichia coli,1,Stx2a-Stx2f_chimera,Not Provided,0
+Escherichia coli,40055,Stx2a,Animal,4181
+Escherichia coli,40055,Stx2a,Animal feed,4
+Escherichia coli,40055,Stx2a,Human clinical,31745
+Escherichia coli,40055,Stx2a,Food,1658
+Escherichia coli,40055,Stx2a,Environmental,1716
+Escherichia coli,40055,Stx2a,Other,60
+Escherichia coli,40055,Stx2a,Not Provided,695
+Escherichia coli,6876,Stx2b,Animal,664
+Escherichia coli,6876,Stx2b,Animal feed,10
+Escherichia coli,6876,Stx2b,Human clinical,5950
+Escherichia coli,6876,Stx2b,Food,175
+Escherichia coli,6876,Stx2b,Environmental,26
+Escherichia coli,6876,Stx2b,Other,16
+Escherichia coli,6876,Stx2b,Not Provided,45
+Escherichia coli,1585,Stx2e,Animal,901
+Escherichia coli,1585,Stx2e,Animal feed,4
+Escherichia coli,1585,Stx2e,Human clinical,458
+Escherichia coli,1585,Stx2e,Food,71
+Escherichia coli,1585,Stx2e,Environmental,27
+Escherichia coli,1585,Stx2e,Other,7
+Escherichia coli,1585,Stx2e,Not Provided,121
+Escherichia coli,931,Stx2f,Animal,60
+Escherichia coli,931,Stx2f,Animal feed,0
+Escherichia coli,931,Stx2f,Human clinical,808
+Escherichia coli,931,Stx2f,Food,4
+Escherichia coli,931,Stx2f,Environmental,28
+Escherichia coli,931,Stx2f,Other,3
+Escherichia coli,931,Stx2f,Not Provided,28
+Escherichia coli,484,Stx2g,Animal,207
+Escherichia coli,484,Stx2g,Animal feed,0
+Escherichia coli,484,Stx2g,Human clinical,160
+Escherichia coli,484,Stx2g,Food,60
+Escherichia coli,484,Stx2g,Environmental,44
+Escherichia coli,484,Stx2g,Other,3
+Escherichia coli,484,Stx2g,Not Provided,10
+Escherichia coli,393,Stx2j,Animal,4
+Escherichia coli,393,Stx2j,Animal feed,0
+Escherichia coli,393,Stx2j,Human clinical,382
+Escherichia coli,393,Stx2j,Food,0
+Escherichia coli,393,Stx2j,Environmental,3
+Escherichia coli,393,Stx2j,Other,0
+Escherichia coli,393,Stx2j,Not Provided,4
+Escherichia coli,268,Stx2k,Animal,218
+Escherichia coli,268,Stx2k,Animal feed,0
+Escherichia coli,268,Stx2k,Human clinical,32
+Escherichia coli,268,Stx2k,Food,10
+Escherichia coli,268,Stx2k,Environmental,3
+Escherichia coli,268,Stx2k,Other,0
+Escherichia coli,268,Stx2k,Not Provided,5
