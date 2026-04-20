@@ -1,3 +1,4 @@
+Genus,Stx_allele,Total_w_StxAllele,Source,total_from_source_with_allele
 Escherichia coli,Stx1a_10,0,Animal,0
 Escherichia coli,Stx1a_10,0,Animal feed,0
 Escherichia coli,Stx1a_10,0,Human clinical,0
@@ -13515,4 +13516,3 @@ Escherichia coli,Stx2m_713,0,Food,0
 Escherichia coli,Stx2m_713,0,Environmental,0
 Escherichia coli,Stx2m_713,0,Other,0
 Escherichia coli,Stx2m_713,0,Not Provided,0
-Genus,Stx_allele,Total_w_StxAllele,Source,total_from_source_with_allele
