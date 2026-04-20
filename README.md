@@ -40,16 +40,16 @@ Counts of stx-alleles by isolation source were conducted using the [stx_gene_and
 For the purpose of this study, isolation source assignment was conducted using the following criteria:
 
 \
-**Animal -** any whole animal, biological tissue, or part of an animal including a wound sample from an animal. If a cut of meat was not specified, was placed in animal category. If a food animal and ‘carcass’ was listed, was considered meat. If "feces" was listed it was considered an animal, however if the source attributes were "feces with soil" or "farm manure" it was placed in the environmental category. Birds were also defined as animals. Fish, oysters, and seafood products commonly consumed by humans were placed in the "food" category. Mastitis milk, abceses,  and other diseased/infected parts from animals were left in animal category. Flies or insects were not considered animals, and were placed in the "other" category.
+**Human clinical -** all entries listed as clinical under "attribute_package" or "epi_type" that also specified human or "Homo sapiens". If human, Homo sapiens, or another host organism (e.g. "Bos taurus" listed as host, or "manure" under "isolation_source")  was not indicated the sequence was assigned to the Human clinical category.
 
-**Animal Feed -** Any feed or food listed as an animal or pet food, including domestic or companion animal food, treats, silage, and livestock feed.
+**Animal -** any whole animal, biological tissue, or part of an animal including a wound sample from an animal. If a cut of meat was not specified, was placed in animal category. If a food animal and ‘carcass’ was listed, was considered meat. If "feces" was listed it was considered an animal, however if the source attributes were "feces with soil" or "farm manure" it was placed in the environmental category. Birds were also defined as animals. Fish, oysters, and seafood products commonly consumed by humans were placed in the "Food" category. Mastitis milk, abceses,  and other diseased/infected parts from animals were left in animal category. Flies or insects were not considered animals, and were placed in the "Other" category.
 
-**Clinical -** all entries listed as clinical that also specified human or "Homo sapiens". If human, Homo sapiens, or another host organism was not indicated, the sequence was assigned "Not Provided" (this is due to a number of entries where epi_type are listed as "clinical or host associated" but with an animal source - as we could not differentiate without additional information we placed these "clinical" entries with missing information in the "Not Provided" category.
+**Animal feed -** Any feed or food listed as an animal or pet food, including domestic or companion animal food, treats, silage, and livestock feed.
 
-**Environment -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, including those with manure mixed with soil: manure and bedding, manure in pasture, etc.
+**Environmental -** anything listed as environment, and/or human restaurant and household environments. Also any outdoor environments, eg. yard, ground, water, wastewater, feces and soil, barn litter, including those with manure mixed with soil: manure and bedding, manure in pasture, etc.
 
 **Food -** Any entry listed as food: vegetables, fruit, grains, dairy, fish/seafood products, and mixed food products. Also any animal part that is a meat product. Animal feed and raw companion animal feeds were assigned to the Animal Feed category.
 
 **Not Provided -** Any entry that did not provide enough information to assign a category, or where "not provided" had been indicated.
 
-**Other -** Laboratory strains, and anything else that did not fit the above categories but had additional information which placed it outside of the "Not Provided" category.
+**Other -** Laboratory strains, insects, and anything else that did not fit the above categories but had additional information which placed it outside of the "Not Provided" category.
