@@ -35,6 +35,7 @@ Counts of stx-alleles by isolation source were conducted using the [stx_gene_and
 
 \
 \
+
 ### Source Definitions
 <br/>
 For the purpose of this study, isolation source assignment was conducted using the following criteria:
