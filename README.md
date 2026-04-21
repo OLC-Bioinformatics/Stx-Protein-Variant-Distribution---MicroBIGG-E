@@ -39,7 +39,7 @@ Counts of stx-alleles by isolation source were conducted using the [stx_gene_and
 <br/>
 For the purpose of this study, isolation source assignment was conducted using the following criteria:
 
-\
+<br/>
 **Human clinical -** all entries listed as clinical under "attribute_package" or "epi_type" that also specified human or "Homo sapiens". If human, Homo sapiens, or another host organism (e.g. "Bos taurus" listed as host, or "manure" under "isolation_source")  was not indicated the sequence was assigned to the Human clinical category.
 
 **Animal -** any whole animal, biological tissue, or part of an animal including a wound sample from an animal. If a cut of meat was not specified, was placed in animal category. If a food animal and ‘carcass’ was listed, was considered meat. If "feces" was listed it was considered an animal, however if the source attributes were "feces with soil" or "farm manure" it was placed in the environmental category. Birds were also defined as animals. Fish, oysters, and seafood products commonly consumed by humans were placed in the "Food" category. Mastitis milk, abceses,  and other diseased/infected parts from animals were left in animal category. Flies or insects were not considered animals, and were placed in the "Other" category.
