@@ -29,7 +29,7 @@ library(dplyr) #dataframe manipulation
 library(readxl) #to read xlsx files
 
 #set our working directory
-setwd("C:/Users/coopera/Documents/R_codes/Sarah/stx_paper/github_versions/R_codes/")
+setwd("~/R_codes/")
 
 #import the treefile
 stx2raxmltree <- read.tree(file="Stx2_251112_stx2eremoved_mafft_raxml_JTTGI.raxml.bestTree")
