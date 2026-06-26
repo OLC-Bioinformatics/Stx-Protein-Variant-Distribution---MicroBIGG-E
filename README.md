@@ -4,6 +4,9 @@ If used for publication, please cite:
 
 Clarke et al., 2026 (UNDER REVIEW)
 
+and/or
+
+Cooper, A. L., Wong, A., Tamber, S., Blais, B. W., & Carrillo, C. D. (2024). Analysis of Antimicrobial Resistance in Bacterial Pathogens Recovered from Food and Human Sources: Insights from 639,087 Bacterial Whole-Genome Sequences in the NCBI Pathogen Detection Database. Microorganisms, 12(4), 709. https://doi.org/10.3390/microorganisms12040709
 
 \
 \
