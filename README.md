@@ -29,14 +29,14 @@ As the stx-allele detection produced a datafile with multiple rows for sequences
 
 \
 \
-### **Counts of Stx-allele by Isolation Source**
+## Counts of Stx-allele by Isolation Source
 
 Counts of stx-alleles by isolation source were conducted using the [stx_gene_and_source_counter.py](stx_gene_and_source_counter.py) code with the [aggregated table](Extras/Data_files/aggregated_microbiggs_with_source_locationtime.zip) (produced above) as input.
 
 \
 \
 
-## Source Definitions
+### Source Definitions
 <br/>
 For the purpose of this study, isolation source assignment was conducted using the following criteria:
 
@@ -54,7 +54,8 @@ For the purpose of this study, isolation source assignment was conducted using t
 **Not Provided -** Any entry that did not provide enough information to assign a category, or where "not provided" had been indicated.
 
 **Other -** Laboratory strains, insects, and anything else that did not fit the above categories but had additional information which placed it outside of the "Not Provided" category.
+
 \
-### **Counts of Stx-allele by Region**
+## Counts of Stx-allele by Region
 <br/>
 Sequence region information was extracted from the "geo_loc_name" column of the dataset. Counts of stx-alleles by region were conducted using the [stx_gene_and_.py]() code with the [aggregated table](Extras/Data_files/aggregated_microbiggs_with_source_locationtime.zip) (produced above) as input.
