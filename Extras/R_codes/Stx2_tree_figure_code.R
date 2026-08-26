@@ -151,6 +151,87 @@ dev.off()
 
 
 
+# modifying the shapes of the -like variants ------------------------------
+
+
+cols20like <- c('#e6194b', '#3cb44b', '#ffe119', '#4363d8', #a, a-f-chimera, acd,b 
+            '#f58231', '#911eb4', '#46f0f0', '#f032e6','#f032e6', #c,d,e,f,f-like
+            #'#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
+            '#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
+            '#000000', '#fffac8','#fffac8', '#800000','#800000', '#aaffc3', #k,l,l-like,m,dm-like(now m-like),n
+            '#808000','#808000', #o, o-like
+            '#ffd8b1', '#808080','#000075','#9a6324',#old k colour is at end here
+            '#ffffff'
+)
+
+#going to set a specific layout of tip shapes
+tipshapeslike <- c(21,21,23,#a, a-f chimera, acd
+               21,24,25,#b, c, d,
+               21,21,25,21,22,#e, f,f-like, g, h
+               #21,21,22,23,#i,j,k,l
+               24,24,21,23,25,#i,j,k,l,l-like
+               23,25, 25,21,25 #m,m-like,n,o, o-like
+)
+
+stx2tree <- ggtree(stx2raxmltree, layout = "daylight") %<+% stx2meta + 
+  geom_tippoint(aes(fill=Shiga_toxin_variant, shape=Shiga_toxin_variant), color="black", size=4, alpha=0.6) +
+  
+  #Add dotted lines extending outward from the tip coordinates
+  geom_segment(
+    data = function(x) subset(x, like_labels %in% c('Stx2f_like_1348','Stx2m_like_547',
+                                                    'Stx2o_like_1352','Stx2l_like_1345',
+                                                    'Stx2a-Stx2f_chimera_621','Stx2f_like_1343',
+                                                    'Stx2f_like_1349')
+    ), # Add more labels here if needed
+    aes(
+      x = x, 
+      y = y, 
+      xend = x + cos(angle * pi / 180) * 0.015,  # Adjust 0.04 to control line length
+      yend = y + sin(angle * pi / 180) * 0.015
+    ),
+    linetype = "dotted", 
+    color = "black",
+    linewidth = 0.5
+  ) +
+  
+  # Replaced geom_tiplab with geom_text2 for dynamic angle & offset handling
+  geom_text2(
+    data = function(x) subset(x, like_labels %in% c('Stx2f_like_1348','Stx2m_like_547',
+                                                    'Stx2o_like_1352','Stx2l_like_1345',
+                                                    'Stx2a-Stx2f_chimera_621','Stx2f_like_1343',
+                                                    'Stx2f_like_1349')),
+    aes(
+      x = x + cos(angle * pi / 180) * 0.0151,    
+      y = y + sin(angle * pi / 180) * 0.0151,
+      label = like_labels,
+      # Label ROTATIONS:
+      # Stx2f 1343 is tilted downward slightly (-60 degrees) to dodge the tree line. 
+      # 1348 remains completely flat (0 degrees).
+      angle = ifelse(like_labels == "Stx2f_like_1343", -60,
+                     ifelse(like_labels == "Stx2f_like_1348", 0, 
+                            ifelse(angle > 90 & angle < 270, angle + 180, angle))),
+      # Keep both left-aligned relative to their pointer lines
+      hjust = ifelse(like_labels %in% c("Stx2f_like_1348", "Stx2f_like_1343"), 0, 
+                     ifelse(angle > 90 & angle < 270, 1, 0))
+    ),
+    size = 4, 
+    color = "black"
+  ) +
+  scale_shape_manual(values = tipshapeslike, guide = guide_legend(ncol = 1)) +
+  scale_fill_manual(values = cols20like, guide = guide_legend(ncol = 1)) +
+  #EXPAND CANVAS: Adds 10% padding to all sides of the tree so labels fit perfectly
+  hexpand(0.1) +
+  theme_tree2() +
+  theme(
+    legend.position = c(1.2,0.95),
+    legend.justification = c("right", "top"),
+    legend.text = element_text(size = 20), 
+    legend.title = element_text(size = 22)
+  ) +
+  labs(fill = "Stx Variant", shape = "Stx Variant")
+
+stx2tree
+
 # subset the acd portion of the tree --------------------------------------
 
 
