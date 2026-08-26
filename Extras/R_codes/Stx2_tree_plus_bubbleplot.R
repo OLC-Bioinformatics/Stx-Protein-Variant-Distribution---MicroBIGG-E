@@ -12,7 +12,7 @@ library(ggsci)
 library(ggtreeExtra)
 
 #set our working directory
-setwd("~/R_codes/")
+setwd("/home/olcbio/Documents/R/sarah/stx_paper_2026/")
 
 
 #read in our excel data
@@ -21,6 +21,7 @@ stxallelesdata
 
 #need to separate the stx1 and stx2 data..
 library(tidyverse)
+library(stringr)
 stx2alleles <- stxallelesdata %>%
   filter(str_detect(Stx_allele, "Stx2"))
 stx2alleles
@@ -103,6 +104,7 @@ head(summeddfallele)
 
 stx2allele_greater100 <- summeddfallele %>%
   filter(Total_w_StxAllele >= 100)
+unique(stx2allele_greater100$Stx_allele)
 
 ggplot(stx2allele_greater100,
        aes(x=reorder(Stx_allele, Total_w_StxAllele), #reordering based on the number of sequences, so largest to smallest number
@@ -146,7 +148,7 @@ stx2raxmltree <- read.tree(file="Stx2_251112_stx2eremoved_mafft_raxml_JTTGI.raxm
 stx2raxmltree
 
 #bring in some metadata
-stx2meta <-  read_excel("R_codes/stx_tree_data_forR.xlsx", sheet="Stx2")
+stx2meta <-  read_excel("sarah_email/stx_tree_data_forR.xlsx", sheet="Stx2")
 stx2meta
 
 #the tree tip labels currently include the allele_pairs. We need to change the tip labels to the Stx_Type_Name from our metadata, because this is what matches the pies
@@ -183,13 +185,35 @@ tipshapes <- c(21,21,23,#a, a-f chimera, acd
                24,21,22,23,#i,j,k,l
                24,25,21 #m,n,o
 )
+
+
+#from the stx2-tree
+cols20like <- c('#e6194b', '#3cb44b', '#ffe119', '#4363d8', #a, a-f-chimera, acd,b 
+                '#f58231', '#911eb4', '#46f0f0', '#f032e6','#f032e6', #c,d,e,f,f-like
+                #'#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
+                '#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
+                '#000000', '#fffac8','#fffac8', '#800000','#800000', '#aaffc3', #k,l,l-like,m,dm-like(now m-like),n
+                '#808000','#808000', #o, o-like
+                '#ffd8b1', '#808080','#000075','#9a6324',#old k colour is at end here
+                '#ffffff'
+)
+
+tipshapeslike <- c(21,21,23,#a, a-f chimera, acd
+                   21,24,25,#b, c, d,
+                   21,21,25,21,22,#e, f,f-like, g, h
+                   #21,21,22,23,#i,j,k,l
+                   24,24,21,23,25,#i,j,k,l,l-like
+                   23,25, 25,21,25 #m,m-like,n,o, o-like
+)
+
+
 grtr100cols <- c('#e6194b', #'#3cb44b', '#ffe119', #a, a-f-chimera, acd,
                  '#4363d8', #b 
                  '#f58231', '#911eb4',#'#000075', #c,d,dm-like,
                  '#46f0f0', '#f032e6',#'#000000', #e,f,f-like
                  '#bcf60c', #'#fabebe', '#008080', #g,h,i,
                  '#e6beff', #j
-                 '#9a6324', #k,
+                 '#000000', #k,
                  #'#fffac8', '#800000', #l,m
                  '#aaffc3',#n
                  '#808000', '#ffd8b1',  '#808080', #o
@@ -201,7 +225,7 @@ grtr100shapes <- c(21,#21,23,#a, a-f chimera, acd
                    21,21,#23,#e, f,f-like,
                    21,#23, #g, h
                    #24,#i,
-                   21,22,#23,#j,k,l
+                   21,21,#23,#j,k,l
                    #24,
                    25#,21 #m,n,o
 )
@@ -325,7 +349,7 @@ plot_grid(print(combined_plots), #need to use print to get aplot to be nice
 
 #lets save it
 dpi=300
-jpeg(filename="Figures/Figure6-stx2_tree_bubbleplot.jpg", width = 15*dpi, height = 12*dpi, res=dpi)
+jpeg(filename="Figure6-stx2_tree_bubbleplot.jpg", width = 15*dpi, height = 12*dpi, res=dpi)
 plot_grid(print(combined_plots), #need to use print to get aplot to be nice
           bottom_legends,
           ncol = 1,
