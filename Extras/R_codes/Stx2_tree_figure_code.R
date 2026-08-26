@@ -31,7 +31,7 @@ library(dplyr) #dataframe manipulation
 library(readxl) #to read xlsx files
 
 #set our working directory
-setwd("")
+setwd("/home/olcbio/Documents/R/sarah/stx_paper_2026/sarah_email")
 
 #import the treefile
 stx2raxmltree <- read.tree(file="Stx2_251112_stx2eremoved_mafft_raxml_JTTGI.raxml.bestTree")
@@ -133,6 +133,7 @@ stx2tree <- ggtree(stx2raxmltree, layout = "daylight") %<+% stx2meta +
   scale_fill_manual(values = cols20) +
   #EXPAND CANVAS: Adds 10% padding to all sides of the tree so labels fit perfectly
   hexpand(0.1) +
+  theme_tree2() +
   theme(
     legend.position = c(1.2,0.95),
     legend.justification = c("right", "top"),
@@ -209,8 +210,9 @@ subacd <- ggtree(subsetstxacd,layout = "daylight",
   ) +
   scale_shape_manual(values = tipsacd) +
   scale_fill_manual(values=colsacd) +
+  theme_tree2() +
   theme(legend.position = "none"
-  )
+  ) 
 
 subacd
 
@@ -269,17 +271,18 @@ ggtree(subsetstxacd,layout = "daylight",
 library(patchwork)
 
 #inset_element = object, left, bottom, right, top
-stx2tree +inset_element(subacd, 1.2, 0, 1.6, 0.4,
+stx2tree + inset_element(subacd, 1.2, 0.01, 1.6, 0.4,
                         clip = FALSE)
 #to add a label
 subacd + labs(tag = "(b)") +
   theme(plot.tag = element_text(size = 22, face = "bold")) 
 
-jpeg("Figure2-Stx2_tree_with_subset.jpeg", height=15*dpi, width=22*dpi, res=dpi)
+dpi=250
+jpeg("Figure2-Stx2_tree_with_subset_scalebar.jpeg", height=15*dpi, width=22*dpi, res=dpi)
 stx2tree + labs(tag = "(a)") +
   theme(plot.tag = element_text(size = 22, face = "bold", hjust = -0.5, vjust = 0.1)) + 
   inset_element(subacd + labs(tag = "(b)") + theme(plot.tag = element_text(size = 22, face = "bold"), plot.tag.position = c(0.05, 0.95) # <-- x = 5% from left, y = 95% from bottom,
                                                    ), 
-                left = 0.8, bottom = 0, right = 1.4, top = 0.45,
+                left = 0.8, bottom = 0.01, right = 1.4, top = 0.451,
                         clip = FALSE)
 dev.off()
