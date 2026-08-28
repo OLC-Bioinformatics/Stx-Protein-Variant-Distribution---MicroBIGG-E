@@ -42,6 +42,9 @@ stx2raxmltree
 stx2meta <- read_excel("stx_tree_data_forR.xlsx", sheet="Stx2")
 stx2meta
 
+stx2meta$Shiga_toxin_variant <- as.factor(stx2meta$Shiga_toxin_variant)
+levels(stx2meta$Shiga_toxin_variant)
+
 
 #color palette for 25 different colours
 library(pals)
@@ -51,7 +54,7 @@ pal.bands(alphabet, alphabet2, cols25, glasbey, kelly, polychrome,
 #labs = c('cols25')
 pal.bands(alphabet(), show.names = TRUE)
 #going to make our own so we can continue the colours in subsetted trees
-cols20 <- c('#e6194b', '#3cb44b', '#ffe119', '#4363d8', #a, a-f-chimera, acd,b 
+cols20 <- c('#3cb44b','#e6194b',  '#ffe119', '#4363d8', #novel (previously a-f-chimera),a,  acd,b 
             '#f58231', '#911eb4', '#46f0f0', '#f032e6','#000000', #c,d,e,f,f-like
             #'#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
             '#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
@@ -62,7 +65,7 @@ cols20 <- c('#e6194b', '#3cb44b', '#ffe119', '#4363d8', #a, a-f-chimera, acd,b
 )
 
 #going to set a specific layout of tip shapes
-tipshapes <- c(21,21,23,#a, a-f chimera, acd
+tipshapes <- c(21,21,23,#a-f chimera,a,  acd
                21,24,25,#b, c, d,
                21,21,22,21,23,#e, f,f-like, g, h
                #21,21,22,23,#i,j,k,l
@@ -154,7 +157,7 @@ dev.off()
 # modifying the shapes of the -like variants ------------------------------
 
 
-cols20like <- c('#e6194b', '#3cb44b', '#ffe119', '#4363d8', #a, a-f-chimera, acd,b 
+cols20like <- c('#3cb44b', '#e6194b', '#ffe119', '#4363d8', #novel/a-f-chimera, a,  acd,b 
             '#f58231', '#911eb4', '#46f0f0', '#f032e6','#f032e6', #c,d,e,f,f-like
             #'#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
             '#bcf60c', '#fabebe', '#008080', '#e6beff', #g,h,i,j
@@ -165,7 +168,7 @@ cols20like <- c('#e6194b', '#3cb44b', '#ffe119', '#4363d8', #a, a-f-chimera, acd
 )
 
 #going to set a specific layout of tip shapes
-tipshapeslike <- c(21,21,23,#a, a-f chimera, acd
+tipshapeslike <- c(21,21,23,#a-f chimera/novel, a, acd
                21,24,25,#b, c, d,
                21,21,25,21,22,#e, f,f-like, g, h
                #21,21,22,23,#i,j,k,l
@@ -180,7 +183,7 @@ stx2tree <- ggtree(stx2raxmltree, layout = "daylight") %<+% stx2meta +
   geom_segment(
     data = function(x) subset(x, like_labels %in% c('Stx2f_like_1348','Stx2m_like_547',
                                                     'Stx2o_like_1352','Stx2l_like_1345',
-                                                    'Stx2a-Stx2f_chimera_621','Stx2f_like_1343',
+                                                    'Stx2_novel_621','Stx2f_like_1343',
                                                     'Stx2f_like_1349')
     ), # Add more labels here if needed
     aes(
@@ -198,7 +201,7 @@ stx2tree <- ggtree(stx2raxmltree, layout = "daylight") %<+% stx2meta +
   geom_text2(
     data = function(x) subset(x, like_labels %in% c('Stx2f_like_1348','Stx2m_like_547',
                                                     'Stx2o_like_1352','Stx2l_like_1345',
-                                                    'Stx2a-Stx2f_chimera_621','Stx2f_like_1343',
+                                                    'Stx2_novel_621','Stx2f_like_1343',
                                                     'Stx2f_like_1349')),
     aes(
       x = x + cos(angle * pi / 180) * 0.0151,    
