@@ -31,7 +31,7 @@ As the stx-allele detection produced a datafile with multiple rows for sequences
 
 ## Counts of Stx-allele by Isolation Source
 
-Counts of stx-alleles by isolation source were conducted using the [stx_gene_and_source_counter.py](stx_gene_and_source_counter.py) code with the [aggregated table](Extras/Data_files/aggregated_microbiggs_with_source_locationtime.zip) (produced above) as input.
+Counts of stx-alleles by isolation source were conducted using the [stx_gene_and_source_counter.py](stx_gene_and_source_counter.py) code with the [aggregated table](Extras/Data_files/aggregated_curated_data_w_source_and_location-261124.zip) (produced above) as input.
 
 </br>
 
