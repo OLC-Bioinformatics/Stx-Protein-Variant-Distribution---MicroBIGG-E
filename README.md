@@ -27,14 +27,13 @@ Results from Stx-allele detection with KMA and metadata source-assignment were a
 
 As the stx-allele detection produced a datafile with multiple rows for sequences where more than one stx-allele was present, the data table was then aggregated using python and the "groupby" function to produce a table with one row per unique sequence, and columns containing all stx-allele information for each sequence.
 
-\
-\
+<br>
+
 ## Counts of Stx-allele by Isolation Source
 
 Counts of stx-alleles by isolation source were conducted using the [stx_gene_and_source_counter.py](stx_gene_and_source_counter.py) code with the [aggregated table](Extras/Data_files/aggregated_microbiggs_with_source_locationtime.zip) (produced above) as input.
 
-\
-\
+</br>
 
 ### Source Definitions
 <br/>
@@ -55,7 +54,8 @@ For the purpose of this study, isolation source assignment was conducted using t
 
 **Other -** Laboratory strains, insects, and anything else that did not fit the above categories but had additional information which placed it outside of the "Not Provided" category.
 
-\
+<br>
+
 ## Counts of Stx-allele by Region
 <br/>
 Sequence region information was extracted from the "geo_loc_name" column of the dataset. Counts of stx-alleles by region were conducted using the [stx_gene_and_.py](stx_gene_and_source_counter.py) code with the [aggregated table](Extras/Data_files/aggregated_microbiggs_with_source_locationtime.zip) (produced above) as input.
